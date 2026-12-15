@@ -1,10 +1,10 @@
 <div align="center">
 
-![banner](https://github.com/bowtiedpyro/bowtiedpyro/assets/101187520/3d252b40-952c-441f-b81b-b368f2a722f2)
+![BowTiedPyro](./banner.png)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF6B35&center=true&vCenter=true&width=600&lines=Pyro+%F0%9F%94%A5+Software+Engineer;Building+the+future;Shipping+from+Pyroland;Obsessed+with+clean+code" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=E4573D&center=true&vCenter=true&width=600&lines=Pyro+%F0%9F%94%A5+Software+Engineer;Building+the+future;Shipping+from+Pyroland;Obsessed+with+clean+code" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=bowtiedpyro&label=Profile+views&color=FF6B35&style=for-the-badge" alt="profile views" />
+<img src="https://komarev.com/ghpvc/?username=bowtiedpyro&label=Profile+views&color=E4573D&style=for-the-badge" alt="profile views" />
 
 </div>
 
@@ -35,7 +35,7 @@ Allround Software engineer with a scientific approach to solving problems.
 </p>
 
 <p align="center">
-  <img alt="Pyro's contribution graph" src="https://ghchart.rshah.org/FF6B35/bowtiedpyro" />
+  <img alt="Pyro's contribution graph" src="https://ghchart.rshah.org/E4573D/bowtiedpyro" />
 </p>
 
 ## General
